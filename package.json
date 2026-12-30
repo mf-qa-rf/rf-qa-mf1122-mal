@@ -1,0 +1,9 @@
+{
+  "name": "rf-qa-mf1122-mal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QA test fixture. Lockfile only. Do not install.",
+  "dependencies": {
+    "flatmap-stream": "0.1.1"
+  }
+}
